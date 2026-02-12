@@ -958,6 +958,42 @@
     box-shadow: 0 5px 20px rgba(17, 17, 17, 0.3);
 }
 
+@media (max-width: 1024px) {
+    .page-container {
+        padding: 0 2rem;
+    }
+
+    .work-hero {
+        padding: clamp(3rem, 8vw, 6rem) 2rem clamp(2rem, 6vw, 4rem) 2rem;
+    }
+
+    .featured-work-section,
+    .services-intro,
+    .services-grid-section,
+    .process-section,
+    .cta-section {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    .work-hero-content,
+    .featured-project {
+        gap: clamp(2rem, 5vw, 3rem);
+    }
+
+    .content-grid {
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .news-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    }
+}
+
 @media (max-width: 768px) {
     .services-grid {
         grid-template-columns: 1fr;
